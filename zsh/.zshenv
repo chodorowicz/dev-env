@@ -35,3 +35,8 @@ export NODE_OPTIONS="--max-old-space-size=8192"
 if command -v mise >/dev/null 2>&1; then
 	eval "$(mise activate zsh --shims)"
 fi
+
+# Impeccable design skill: no choice telemetry, no update check
+export IMPECCABLE_NO_TELEMETRY=1
+export IMPECCABLE_NO_UPDATE_CHECK=1
+export DO_NOT_TRACK=1
