@@ -1,3 +1,3 @@
-cask "linear-linear"
+cask "linear"
 cask "figma"
 brew "rlwrap"
