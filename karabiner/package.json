@@ -3,13 +3,12 @@
 	"description": "karabiner config in karabiner.ts",
 	"scripts": {
 		"build": "tsx karabiner.ts",
-		"build:watch": "tsx watch karabiner.ts",
-		"update": "npm update karabiner.ts"
+		"build:watch": "tsx watch karabiner.ts"
 	},
 	"devDependencies": {
 		"@types/node": "^20",
 		"karabiner.ts": "^1.35.1",
-		"karabiner.ts-greg-mods": "file:../../personal/karabiner.ts-greg-mods",
+		"karabiner.ts-greg-mods": "^0.8.3",
 		"tsx": "^4.20.4",
 		"typescript": "^5"
 	}
