@@ -1,2 +1,11 @@
 [tools]
 node = "24"
+pnpm = "10" # npm.package_manager below needs pnpm on PATH; 11+ changed approve-builds
+"npm:@readwise/cli" = "latest"
+
+[settings]
+# Install npm: tools with pnpm (the pnpm tool above) instead of mise's embedded aube.
+npm.package_manager = "pnpm"
+# Supply-chain guard: skip versions (and unpinned transitive deps) published in
+# the last 7 days. Applies to every backend; exact pins are not filtered.
+minimum_release_age = "7d"
