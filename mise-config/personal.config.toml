@@ -2,6 +2,7 @@
 node = "24"
 pnpm = "10" # npm.package_manager below needs pnpm on PATH; 11+ changed approve-builds
 "npm:@readwise/cli" = "latest"
+git-lfs = "3.8.1" # ~/.gitconfig's lfs filter calls git-lfs in every repo
 
 [settings]
 # Install npm: tools with pnpm (the pnpm tool above) instead of mise's embedded aube.
