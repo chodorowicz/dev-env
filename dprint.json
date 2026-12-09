@@ -1,0 +1,9 @@
+{
+  "markdown": {
+    "textWrap": "maintain"
+  },
+  "excludes": ["**/node_modules"],
+  "plugins": [
+    "npm:@dprint/markdown@0.31.1"
+  ]
+}
