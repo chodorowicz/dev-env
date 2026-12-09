@@ -65,6 +65,7 @@ export function appsLauncherWithManipulator() {
           ["o", "Obsidian", []],
 					["r", "Orca", []],
 					["p", "1Password", [["o", "Postman"]]],
+					["t", "Crest", []],
 					["v", "Visual Studio Code", [["i", "Vivaldi"]]],
 					["w", "WebStorm", []],
 					["x", "Zed", []],

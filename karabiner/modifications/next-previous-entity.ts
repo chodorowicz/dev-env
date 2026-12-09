@@ -26,7 +26,7 @@ function nextPreviousEntityWithModifier() {
 			),
 			// next previous tab
 			...inApps(
-				["Arc.app", "Zen"],
+				["Arc.app", "Zen", "Crest"],
 				map("i").to("down_arrow", ["left_command", "left_option"]),
 				map("u").to("up_arrow", ["left_command", "left_option"]),
 			),
