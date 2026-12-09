@@ -37,7 +37,6 @@ export function appsLauncherWithManipulator() {
 		rule("apps").manipulators([
 			withModifier("right_command")(
 				mapMultipleApps([
-					["a", "Arc", []],
 					["b", "Bloom", []],
 					["c", "Google Chrome", [["p", "Cypress"]]],
 					["e", "eM Client", []],

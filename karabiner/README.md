@@ -19,14 +19,14 @@ Written with [karabiner.ts](https://github.com/evan-liu/karabiner.ts) and `karab
 
 ## Panels and tabs
 
-| Shortcut                    | Action              | Apps                                                           |
-| --------------------------- | ------------------- | -------------------------------------------------------------- |
-| Meh + `'` or hold `r` + `m` | Toggle left panel   | VS Code, Zed, Orca                                             |
-| Meh + `\` or hold `r` + `,` | Toggle right panel  | VS Code, Zed, Orca                                             |
-| Hold `r` + `u`              | Previous tab        | Chrome, Vivaldi, Arc, Zen, VS Code, Zed, Orca, iTerm, Obsidian |
-| Hold `r` + `i`              | Next tab            | same as above                                                  |
-| Hold `r` + `e`              | Focus file explorer | VS Code, Zed                                                   |
-| Hold `r` + `w`              | Close tab (`⌘W`)    | all                                                            |
+| Shortcut                    | Action              | Apps                                                      |
+| --------------------------- | ------------------- | --------------------------------------------------------- |
+| Meh + `'` or hold `r` + `m` | Toggle left panel   | VS Code, Zed, Orca                                        |
+| Meh + `\` or hold `r` + `,` | Toggle right panel  | VS Code, Zed, Orca                                        |
+| Hold `r` + `u`              | Previous tab        | Chrome, Vivaldi, Zen, VS Code, Zed, Orca, iTerm, Obsidian |
+| Hold `r` + `i`              | Next tab            | same as above                                             |
+| Hold `r` + `e`              | Focus file explorer | VS Code, Zed                                              |
+| Hold `r` + `w`              | Close tab (`⌘W`)    | all                                                       |
 
 ## Windows (Rectangle Pro)
 
@@ -65,7 +65,6 @@ Right `⌘` + key opens the app. For the second column, keep right `⌘` and the
 
 | Key | App                | Second key             |
 | --- | ------------------ | ---------------------- |
-| `a` | Arc                |                        |
 | `b` | Bloom              |                        |
 | `c` | Google Chrome      | `p` Cypress            |
 | `e` | eM Client          |                        |
