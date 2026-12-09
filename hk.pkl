@@ -1,0 +1,8 @@
+amends "hk:/Config.pkl"
+import "hk:/Builtins.pkl"
+
+local linters = new Mapping {
+    ["dprint"] = Builtins.dprint
+}
+
+steps = linters
