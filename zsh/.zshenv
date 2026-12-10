@@ -7,7 +7,7 @@ export PATH="/usr/local/sbin":$PATH
 export PATH="$HOME/local/sbin":$PATH
 export PATH="$HOME/.local/bin":$PATH
 # export PATH="$HOME/.console-ninja/.bin":$PATH
-export PATH="$HOME/dev-env/bin":$PATH
+export PATH="{{dotter.current_dir}}/bin":$PATH
 
 # search for folders in home directory
 #   https://mike.place/2017/fzf-fd/

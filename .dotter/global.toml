@@ -10,6 +10,7 @@
 "zsh/.zprofile" = "~/.zprofile"
 "zsh/.zshenv" = "~/.zshenv"
 "zsh/config" = "~/.config/zsh/"
+"starship.toml" = "~/.config/starship.toml"
 
 [husky.files]
 "husky/init.sh" = "~/.config/husky/init.sh"
