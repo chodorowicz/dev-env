@@ -19,7 +19,7 @@ else
 fi
 
 # Starship
-export STARSHIP_CONFIG="$HOME/dotfiles/starship.toml"
+export STARSHIP_CONFIG="$HOME/dev-env/starship.toml"
 eval "$(starship init zsh)"
 
 # nvm
